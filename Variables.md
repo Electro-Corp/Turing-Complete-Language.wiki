@@ -12,3 +12,8 @@ To print to terminal, we use:
 ```
 push foo
 ```
+A reserved variable is `currentpoint`, a variable that represents the value at the current pointer location. 
+```
+set currentpoint n
+set foo currentpoint
+```
