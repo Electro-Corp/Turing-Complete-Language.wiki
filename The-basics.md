@@ -16,5 +16,8 @@ left
 [ GO TO N POSITION ] 
 goto n
 ```
-
+To print the value at the current pointer location, use:
+```
+out
+```
 The language, however, can do much more now. Check the sidebar to go to the variable page. 
