@@ -1,4 +1,4 @@
-# Pointers
+# Random increment function memory shit idk
 The original scope of the project was to emulate a turing machine, and so it inits a list of 60k elements. We can increment the value at the current location:
 ```
 inc
